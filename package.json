@@ -8,16 +8,16 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/rajvarshith14/being-infinity-workshop.git"
+    "url": "git+https://github.com/sailalitharaam/being_infinity_workshop.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/rajvarshith14/being-infinity-workshop/issues"
+    "url": "https://github.com/sailalitharaam/being_infinity_workshop/issues"
   },
-  "homepage": "https://github.com/rajvarshith14/being-infinity-workshop#readme",
+  "homepage": "https://github.com/sailalitharaam/being_infinity_workshop#readme",
   "dependencies": {
     "express": "^5.3.0",
     "nodemon": "^3.1.11"
